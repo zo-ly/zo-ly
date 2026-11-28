@@ -10,7 +10,7 @@
     @keyframes grow { from { transform: scaleX(0) } to { transform: scaleX(1) } }
   </style>
   <rect width="540" height="232" rx="4.5" fill="#ffffff"/>
-  <text class="summary fade" x="20" y="27" style="animation-delay:150ms">Last 7 days · 43h 3m total · 9h 0m best day</text>
+  <text class="summary fade" x="20" y="27" style="animation-delay:150ms">Last 7 days · 46h 26m total · 9h 0m best day</text>
   
   <g transform="translate(0, 50)">
     <text class="name fade" x="20" y="9" style="animation-delay:300ms">Markdown</text>
@@ -22,44 +22,44 @@
   <g transform="translate(0, 74)">
     <text class="name fade" x="20" y="9" style="animation-delay:400ms">TypeScript</text>
     <g transform="translate(130, 2)">
-      <rect class="bar" width="146.3" height="14" rx="3" fill="#3178c6" style="animation-delay:400ms"/>
+      <rect class="bar" width="126.9" height="14" rx="3" fill="#3178c6" style="animation-delay:400ms"/>
     </g>
-    <text class="percent fade" x="520" y="9" text-anchor="end" style="animation-delay:400ms">18%</text>
+    <text class="percent fade" x="520" y="9" text-anchor="end" style="animation-delay:400ms">16%</text>
   </g>
   <g transform="translate(0, 98)">
     <text class="name fade" x="20" y="9" style="animation-delay:500ms">Ruby</text>
     <g transform="translate(130, 2)">
-      <rect class="bar" width="122.6" height="14" rx="3" fill="#701516" style="animation-delay:500ms"/>
+      <rect class="bar" width="116.1" height="14" rx="3" fill="#701516" style="animation-delay:500ms"/>
     </g>
     <text class="percent fade" x="520" y="9" text-anchor="end" style="animation-delay:500ms">15%</text>
   </g>
   <g transform="translate(0, 122)">
     <text class="name fade" x="20" y="9" style="animation-delay:600ms">JSON</text>
     <g transform="translate(130, 2)">
-      <rect class="bar" width="84.4" height="14" rx="3" fill="#292929" style="animation-delay:600ms"/>
+      <rect class="bar" width="79.9" height="14" rx="3" fill="#292929" style="animation-delay:600ms"/>
     </g>
-    <text class="percent fade" x="520" y="9" text-anchor="end" style="animation-delay:600ms">11%</text>
+    <text class="percent fade" x="520" y="9" text-anchor="end" style="animation-delay:600ms">10%</text>
   </g>
   <g transform="translate(0, 146)">
-    <text class="name fade" x="20" y="9" style="animation-delay:700ms">Shell</text>
+    <text class="name fade" x="20" y="9" style="animation-delay:700ms">Python</text>
     <g transform="translate(130, 2)">
-      <rect class="bar" width="31.7" height="14" rx="3" fill="#89e051" style="animation-delay:700ms"/>
+      <rect class="bar" width="37.0" height="14" rx="3" fill="#3572A5" style="animation-delay:700ms"/>
     </g>
     <text class="percent fade" x="520" y="9" text-anchor="end" style="animation-delay:700ms">4%</text>
   </g>
   <g transform="translate(0, 170)">
-    <text class="name fade" x="20" y="9" style="animation-delay:800ms">PowerShell</text>
+    <text class="name fade" x="20" y="9" style="animation-delay:800ms">Shell</text>
     <g transform="translate(130, 2)">
-      <rect class="bar" width="26.3" height="14" rx="3" fill="#012456" style="animation-delay:800ms"/>
+      <rect class="bar" width="30.0" height="14" rx="3" fill="#89e051" style="animation-delay:800ms"/>
     </g>
-    <text class="percent fade" x="520" y="9" text-anchor="end" style="animation-delay:800ms">3%</text>
+    <text class="percent fade" x="520" y="9" text-anchor="end" style="animation-delay:800ms">4%</text>
   </g>
   <g transform="translate(0, 194)">
     <text class="name fade" x="20" y="9" style="animation-delay:900ms">Other</text>
     <g transform="translate(130, 2)">
-      <rect class="bar" width="40.5" height="14" rx="3" fill="#8b949e" style="animation-delay:900ms"/>
+      <rect class="bar" width="59.8" height="14" rx="3" fill="#8b949e" style="animation-delay:900ms"/>
     </g>
-    <text class="percent fade" x="520" y="9" text-anchor="end" style="animation-delay:900ms">5%</text>
+    <text class="percent fade" x="520" y="9" text-anchor="end" style="animation-delay:900ms">7%</text>
   </g>
   
 </svg>
