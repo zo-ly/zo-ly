@@ -10,54 +10,54 @@
     @keyframes grow { from { transform: scaleX(0) } to { transform: scaleX(1) } }
   </style>
   <rect width="540" height="232" rx="4.5" fill="#22272e"/>
-  <text class="summary fade" x="20" y="27" style="animation-delay:150ms">Last 7 days · 45h 7m total · 9h 0m best day</text>
+  <text class="summary fade" x="20" y="27" style="animation-delay:150ms">Last 7 days · 44h 51m total · 9h 0m best day</text>
   
   <g transform="translate(0, 50)">
     <text class="name fade" x="20" y="9" style="animation-delay:300ms">Markdown</text>
     <g transform="translate(130, 2)">
       <rect class="bar" width="340.0" height="14" rx="3" fill="#7795cb" style="animation-delay:300ms"/>
     </g>
-    <text class="percent fade" x="520" y="9" text-anchor="end" style="animation-delay:300ms">41%</text>
+    <text class="percent fade" x="520" y="9" text-anchor="end" style="animation-delay:300ms">39%</text>
   </g>
   <g transform="translate(0, 74)">
-    <text class="name fade" x="20" y="9" style="animation-delay:400ms">TypeScript</text>
+    <text class="name fade" x="20" y="9" style="animation-delay:400ms">Ruby</text>
     <g transform="translate(130, 2)">
-      <rect class="bar" width="139.6" height="14" rx="3" fill="#3178c6" style="animation-delay:400ms"/>
+      <rect class="bar" width="154.2" height="14" rx="3" fill="#b07e7f" style="animation-delay:400ms"/>
     </g>
-    <text class="percent fade" x="520" y="9" text-anchor="end" style="animation-delay:400ms">17%</text>
+    <text class="percent fade" x="520" y="9" text-anchor="end" style="animation-delay:400ms">18%</text>
   </g>
   <g transform="translate(0, 98)">
-    <text class="name fade" x="20" y="9" style="animation-delay:500ms">Ruby</text>
+    <text class="name fade" x="20" y="9" style="animation-delay:500ms">TypeScript</text>
     <g transform="translate(130, 2)">
-      <rect class="bar" width="127.7" height="14" rx="3" fill="#b07e7f" style="animation-delay:500ms"/>
+      <rect class="bar" width="143.8" height="14" rx="3" fill="#3178c6" style="animation-delay:500ms"/>
     </g>
-    <text class="percent fade" x="520" y="9" text-anchor="end" style="animation-delay:500ms">15%</text>
+    <text class="percent fade" x="520" y="9" text-anchor="end" style="animation-delay:500ms">16%</text>
   </g>
   <g transform="translate(0, 122)">
     <text class="name fade" x="20" y="9" style="animation-delay:600ms">JSON</text>
     <g transform="translate(130, 2)">
-      <rect class="bar" width="88.0" height="14" rx="3" fill="#898989" style="animation-delay:600ms"/>
+      <rect class="bar" width="84.2" height="14" rx="3" fill="#898989" style="animation-delay:600ms"/>
     </g>
     <text class="percent fade" x="520" y="9" text-anchor="end" style="animation-delay:600ms">10%</text>
   </g>
   <g transform="translate(0, 146)">
     <text class="name fade" x="20" y="9" style="animation-delay:700ms">Python</text>
     <g transform="translate(130, 2)">
-      <rect class="bar" width="40.7" height="14" rx="3" fill="#3572A5" style="animation-delay:700ms"/>
+      <rect class="bar" width="48.1" height="14" rx="3" fill="#3572A5" style="animation-delay:700ms"/>
     </g>
     <text class="percent fade" x="520" y="9" text-anchor="end" style="animation-delay:700ms">5%</text>
   </g>
   <g transform="translate(0, 170)">
     <text class="name fade" x="20" y="9" style="animation-delay:800ms">PowerShell</text>
     <g transform="translate(130, 2)">
-      <rect class="bar" width="27.4" height="14" rx="3" fill="#7387a2" style="animation-delay:800ms"/>
+      <rect class="bar" width="28.9" height="14" rx="3" fill="#7387a2" style="animation-delay:800ms"/>
     </g>
     <text class="percent fade" x="520" y="9" text-anchor="end" style="animation-delay:800ms">3%</text>
   </g>
   <g transform="translate(0, 194)">
     <text class="name fade" x="20" y="9" style="animation-delay:900ms">Other</text>
     <g transform="translate(130, 2)">
-      <rect class="bar" width="64.1" height="14" rx="3" fill="#8b949e" style="animation-delay:900ms"/>
+      <rect class="bar" width="59.8" height="14" rx="3" fill="#8b949e" style="animation-delay:900ms"/>
     </g>
     <text class="percent fade" x="520" y="9" text-anchor="end" style="animation-delay:900ms">7%</text>
   </g>
